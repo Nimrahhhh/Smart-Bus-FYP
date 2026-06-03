@@ -1,0 +1,17 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "src/components/MainLayout.js", "src/components/BottomNavigation.js", "src/screens/AlertScreen.js", "src/screens/HomeScreen.js", "src/screens/LoginScreen.js", "src/screens/ProfileScreen.tsx", "src/screens/SignupScreen.js", "src/screens/SplashScreen.js", "src/screens/TicketsScreen.js", "src/screens/ProfileScreen.js"  ]
+}
